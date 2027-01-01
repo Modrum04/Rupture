@@ -4,7 +4,7 @@
 # À lancer depuis le terminal o2switch, dans un clone du dépôt situé hors du
 # dossier web (ex. ~/depots/rupture) :
 #
-#   scripts/deployer-o2switch.sh ~/rupture.mondomaine.fr
+#   scripts/deployer-o2switch.sh ~/rupturev2
 #
 # Étapes : mise à jour de main, npm ci, build Vite, puis copie de dist/ dans le
 # dossier du site. Le contenu de ce dossier est remplacé : tout ce qui n'est pas
@@ -18,7 +18,7 @@ main() {
 
   local destination="${1:-}"
   if [[ -z "$destination" ]]; then
-    echo "Usage : $0 <dossier du site>   (ex. ~/rupture.mondomaine.fr)" >&2
+    echo "Usage : $0 <dossier du site>   (ex. ~/rupturev2)" >&2
     exit 1
   fi
   if [[ ! -d "$destination" ]]; then
