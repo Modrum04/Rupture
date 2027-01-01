@@ -48,9 +48,10 @@ export default function App() {
               <ExportSection />
             </Stack>
           </Accordion.Root>
-          <Text fontSize="xs" color="fg.subtle">
-            Simulation indicative, sans valeur contractuelle.
-          </Text>
+          <HStack justify="space-between" wrap="wrap" gap="2" fontSize="xs" color="fg.subtle">
+            <Text>Simulation indicative, sans valeur contractuelle.</Text>
+            <Text fontFamily="mono">v{__APP_VERSION__}</Text>
+          </HStack>
         </Stack>
       </Container>
     </Box>

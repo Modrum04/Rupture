@@ -19,7 +19,11 @@ export default [
     languageOptions: {
       ecmaVersion: "latest",
       sourceType: "module",
-      globals: globals.browser,
+      globals: {
+        ...globals.browser,
+        // Injecté au build par vite.config.mjs (version + commit).
+        __APP_VERSION__: "readonly",
+      },
       parserOptions: {
         ecmaFeatures: { jsx: true },
       },
